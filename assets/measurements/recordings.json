@@ -1,0 +1,32 @@
+[
+  {
+    "letter": "A",
+    "video": "20261212_171753.mp4",
+    "size": 31214189,
+    "sha256": "de5b7894a0a7dd28796ea682d74d4c25a33e4b005bd5cea100b6d05d9d44962d",
+    "decoded_frames": 602,
+    "last_decoded_seconds": 20.0248,
+    "orientation": "portrait",
+    "sampled_frames": 201
+  },
+  {
+    "letter": "B",
+    "video": "20261212_171844.mp4",
+    "size": 68206216,
+    "sha256": "aa43905577bd524626dffb3f2940b58406b546085a032eddb8d4646d947c3dff",
+    "decoded_frames": 1316,
+    "last_decoded_seconds": 43.8147,
+    "orientation": "portrait",
+    "sampled_frames": 439
+  },
+  {
+    "letter": "C",
+    "video": "20261212_172023.mp4",
+    "size": 20600356,
+    "sha256": "6f6d4ebfecc4f484a7dd3a0275d66ad77456ac5c970fbbdecefe99580355f138",
+    "decoded_frames": 396,
+    "last_decoded_seconds": 13.1611,
+    "orientation": "portrait",
+    "sampled_frames": 132
+  }
+]

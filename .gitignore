@@ -1,0 +1,12 @@
+# Recordings stay on your computer: they show people and store the place of shooting.
+/video/*
+!/video/README.md
+work/
+/*/views/compare/
+.venv/
+node_modules/
+__pycache__/
+*.blend
+*.blend1
+**/references/
+.DS_Store
